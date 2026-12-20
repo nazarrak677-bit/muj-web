@@ -18,17 +18,19 @@
     </nav>
 
 <main>
-    <h2>Orientační ceny servisních prací pro osobní vozy.</h2>
-    <p>Konečná částka závisí na značce, motorizaci a konkrétních dílech</p>
     <table border="2">
+    <caption>Orientační ceny servisních prací pro osobní vozy</caption>
+    <thead>
         <tr>
-            <th>Kategorie</th>
-            <th>Služba</th>
-            <th>Orientační cena</th>
-            <th>Doba trvání</th>
+            <th scope="col">Kategorie</th>
+            <th scope="col">Služba</th>
+            <th scope="col">Orientační cena</th>
+            <th scope="col">Doba trvání</th>
         </tr>
+    </thead>
+    <tbody>
         <tr>
-            <th rowspan="2">Servis a kapaliny</th>
+            <th scope="rowgroup" rowspan="2">Servis a kapaliny</th>
             <td>Výměna motorového oleje a filtru</td>
             <td>od 1800 Kč</td>
             <td>cca 1 hodina</td>
@@ -39,7 +41,7 @@
             <td>cca 30 min</td>
         </tr>
         <tr>
-            <th rowspan="2">Brzdy a podvozek</th>
+            <th scope="rowgroup" rowspan="2">Brzdy a podvozek</th>
             <td>Výměna předních brzdových destiček</td>
             <td>od 3200 Kč</td>
             <td>cca 2 hodiny</td>
@@ -50,7 +52,7 @@
             <td>cca 45 minut</td>
         </tr>
         <tr>
-            <th rowspan="2">Diagnostika a STK</th>
+            <th scope="rowgroup" rowspan="2">Diagnostika a STK</th>
             <td>Načtení řídicích jednotek a výpis chyb</td>
             <td>od 850 Kč</td>
             <td>cca 45 minut</td>
@@ -60,7 +62,14 @@
             <td>od 1500 Kč</td>
             <td>cca 1 až 2 hodiny</td>
         </tr>
-    </table>
+    </tbody>
+    <tfoot>
+        <tr>
+            <th scope="row" colspan="3">Počet služeb v tabulce</th>
+            <td>6</td>
+        </tr>
+    </tfoot>
+</table>
     <div>
         <h2>Autoservis „Náše garáž“ - místo, kde autům rozumíme.</h2>
         <h3>Náš příběh</h3>
