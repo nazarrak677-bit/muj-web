@@ -7,7 +7,7 @@
 </head>
 <body>
     <!-- Sémantické tagy pomáhají prohlížečům i čtečkám líp chápat strukturu stránky, i když bez CSS vypadá stejně. -->
-    <header>
+    <header id="nahoru">
         <h1>Autoservis "Naše garáž"</h1>
         <p>Stavíme na přesném zjištění závady, čisté práci a férové domluvě předem.</p>
     </header>
@@ -18,17 +18,22 @@
         </nav>
 
 <main>
+    <nav>
+        <a href="#ceník">Ceník</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+ <section id="ceník">
     <table border="2">
-    <caption>Orientační ceny servisních prací pro osobní vozy</caption>
-    <thead>
+     <caption>Orientační ceny servisních prací pro osobní vozy</caption>
+     <thead>
         <tr>
             <th scope="col">Kategorie</th>
             <th scope="col">Služba</th>
             <th scope="col">Orientační cena</th>
             <th scope="col">Doba trvání</th>
         </tr>
-    </thead>
-    <tbody>
+     </thead>
+     <tbody>
         <tr>
             <th scope="rowgroup" rowspan="2">Servis a kapaliny</th>
             <td>Výměna motorového oleje a filtru</td>
@@ -62,14 +67,15 @@
             <td>od 1500 Kč</td>
             <td>cca 1 až 2 hodiny</td>
         </tr>
-    </tbody>
-    <tfoot>
+      </tbody>
+     <tfoot>
         <tr>
             <th scope="row" colspan="3">Počet služeb v tabulce</th>
             <td>6</td>
         </tr>
-    </tfoot>
-</table>
+     </tfoot>
+    </table>
+  </section>
     <div>
         <h2>Autoservis „Náše garáž“ - místo, kde autům rozumíme.</h2>
         <h3>Náš příběh</h3>
@@ -98,7 +104,7 @@
     </div>
     </main>
    
-    <footer>
+    <footer id="kontakt">
     <h2>Kontakt</h2>
     <p>Pokud máte jakékoli dotazy nebo potřebujete rezervovat servis, kontaktujte nás:</p>
     <ul>
@@ -118,6 +124,9 @@
             <a href="https://www.stk-plzen.cz/stanice-technicke-kontroly/" target="_blank">Stanice technické kontroly</a> - jak probíhá technická kontrola a co je potřeba připravit
         </li>
     </ul>
+    <nav>
+        <a href="#nahoru">Zpátky nahoru</a>
+    </nav>
 </footer>
 </body>
 </html>
